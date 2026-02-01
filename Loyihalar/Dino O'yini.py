@@ -14,7 +14,7 @@ USTUN_RANGI = (200, 0, 0)
 soat = pygame.time.Clock()
 
 # Dinozavr rasmni yuklash
-dino_rasm = pygame.image.load("images/dino.png")
+dino_rasm = pygame.image.load("Loyihalar/images/dino.png")
 dino_rasm = pygame.transform.scale(dino_rasm, (40, 40))
 
 # Dinozavr parametrlari
