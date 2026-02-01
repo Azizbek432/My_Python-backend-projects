@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azizbek | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">
+            <a href="/" class="logo">Azizbek</a>
+        </div>
+        <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/skills">Skills</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section>
+            <h2>See My Work</h2>
+            <div class="projects">
+                <div class="card">
+                    <h3>My first Project </h3>
+                    <p>My first project is a simple portfolio web-site(Yeah,it's written uzbek language,beause i'm
+                        UZBEK..)</p>
+                    <a href="{{ url_for('static', filename='projects/My-first-site/index.html') }}">View</a>
+                </div>
+                <div class="card">
+                    <h3>Project 1</h3>
+                    <p>A Increment counter built with HTML, CSS, and JavaScript. Yes this is a great project!</p>
+                    <a href="{{ url_for('static', filename='projects/Increment-counter/index.html') }}">View</a>
+                </div>
+                <div class="card">
+                    <h3>Project 2</h3>
+                    <p>My second project is a simple Kinetic loader built with HTML, CSS, and JavaScript.</p>
+                    <a href="{{ url_for('static', filename='projects/Kinetic-loader/index.html') }}">View</a>
+                </div>
+                <div class="card">
+                    <h3>Project 3</h3>
+                    <p>My third project is a To do list application built with HTML,CSS and JavaScript.(Don't delete my
+                        in to do list!)</p>
+                    <a href="{{ url_for('static', filename='projects/To-do-list/index.html') }}">View</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        azizbekabdullayev3400@gmail.com
+        a
+        <br>
+        azizbekabdullayev3500@gmail.com
+    </footer>
+</body>
+
+</html>
