@@ -24,3 +24,34 @@ A productivity bot to manage daily tasks directly within Telegram.
 * **Environment Security:** Securely managing API tokens using `.env` files and `python-dotenv`.
 ..
 
+<details>
+  <summary><b>🇺🇿 O'zbekcha tavsifni ko'rish uchun bosing</b></summary>
+  
+  ---
+
+## 🇺🇿 Loyihalar haqida (O'zbek tilida)
+
+Ushbu repozitoriya mening **Python Backend** yo'nalishidagi ishlarim to'plamidir. Bu yerda asosan avtomatlashtirish, ma'lumotlar bazasi bilan ishlash va foydalanuvchilar bilan muloqotga asoslangan Telegram botlar jamlangan.
+
+### 🚀 Loyihalar ro'yxati
+
+#### 1. 🛠️ DevHelper_uz_bot
+Dasturchilarga foydali asboblar va resurslar bilan yordam berish uchun yaratilgan maxsus bot.
+* **Texnologiyalar:** `aiogram`, `sqlite3`
+* **Asosiy funksiyasi:** Dasturchilar uchun utilitalar va foydali ma'lumotlar almashish.
+
+#### 2. 🎓 StudyMate_UZ_bot
+Talabalarga o'quv jarayonini tashkillashtirishda yordam beradigan ta'lim yordamchisi.
+* **Texnologiyalar:** Python, Ma'lumotlar bazasi integratsiyasi.
+* **Asosiy funksiyasi:** O'quv rejalari va o'quv materiallarini boshqarish.
+
+#### 3. ✅ To_do_list_bot
+Kundalik vazifalarni bevosita Telegram orqali boshqarish uchun mahsuldorlik boti.
+* **Texnologiyalar:** Python, `sqlite3` yordamida CRUD operatsiyalari.
+* **Asosiy funksiyasi:** Eslatmalar bilan vazifalar yaratish, yangilash va o'chirish.
+
+### 🛠️ Texnik amalga oshirish
+* **Ma'lumotlar bazasi:** **SQLite** (`.db` fayllar) yordamida tuzilgan ma'lumotlar ombori.
+* **Xavfsizlik:** API tokenlarni `.env` fayllari va `python-dotenv` yordamida xavfsiz boshqarish.
+
+</details>
